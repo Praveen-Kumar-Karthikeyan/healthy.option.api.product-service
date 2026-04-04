@@ -10,9 +10,9 @@ public class CommonUtility {
 
     public static Products convertToEntity(ProductDTO productDTO) {
         return Products.builder()
-                .productInfo(productDTO.getProductInfo())
-                .perUnitPrice(productDTO.getUnitPrice())
-                .perUnitQuantity(productDTO.getQuantity())
+                .productName(productDTO.getProductInfo())
+                .price(productDTO.getUnitPrice())
+                .quantity(productDTO.getQuantity())
                 .categoryId(productDTO.getCategoryId())
                 .build();
     }
@@ -20,9 +20,9 @@ public class CommonUtility {
     public static ProductDTO convertToDTO(Products products) {
         return ProductDTO.builder()
                 .productId(products.getProductId())
-                .productInfo(products.getProductInfo())
-                .unitPrice(products.getPerUnitPrice())
-                .quantity(products.getPerUnitQuantity())
+                .productInfo(products.getProductName())
+                .unitPrice(products.getPrice())
+                .quantity(products.getQuantity())
                 .categoryId(products.getCategoryId())
                 .build();
     }

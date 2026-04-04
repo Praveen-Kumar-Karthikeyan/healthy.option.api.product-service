@@ -17,8 +17,8 @@ public class Products {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Integer productId;
-    private String productInfo;
-    private Double perUnitPrice;
-    private Integer perUnitQuantity;
+    private String productName;
+    private Double price;
+    private Integer quantity;
     private Integer categoryId;
 }
